@@ -1,0 +1,105 @@
+lmdb==1.7.3
+realesrgan @ git+https://github.com/xinntao/Real-ESRGAN.git@a4abfb2979a7bbff3f69f58f58ae324608821e27
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# Core (already installed; lines kept for documentation only)
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+torchaudio==2.5.1+cu124
+# xformers (missing wheel in session) – uncomment when available
+# xformers==0.0.28.post1
+numpy==2.1.1
+fsspec==2025.3.0
+accelerate==1.10.1
+diffusers==0.35.1
+transformers==4.53.3
+huggingface-hub==0.34.4
+tokenizers==0.20.1
+safetensors==0.6.2
+sentencepiece==0.2.0
+scipy==1.14.1
+pillow==10.4.0
+tqdm==4.66.5
+packaging==24.1
+protobuf==5.28.2
+requests==2.32.3
+regex==2024.9.11
+filelock==3.16.1
+typing-extensions==4.12.2
+psutil==5.9.8
+sympy==1.13.2
+networkx==3.3
+jinja2==3.1.4
+
+# Data / IO
+datasets==3.0.1
+dill==0.3.8
+pyarrow==17.0.0
+pandas==2.2.2
+orjson==3.10.7
+
+# Vision / Upscaling deps
+opencv-python==4.10.0.84
+scikit-image==0.24.0
+tifffile==2024.8.30
+basicsr==1.4.2
+facexlib==0.3.0
+gfpgan==1.3.8
+lmdb==1.5.1
+
+# ONNX / Optimization
+onnx==1.16.2
+onnxruntime==1.18.1
+optimum==1.21.4
+
+# API
+fastapi==0.112.2
+uvicorn==0.30.6
+starlette==0.38.2
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+aiohttp==3.10.5
+aiofiles==24.1.0
+yarl==1.9.4
+multidict==6.0.5
+
+# Misc / Telemetry
+coloredlogs==15.0.1
+humanfriendly==10.0
+GPUtil==1.4.0
+platformdirs==4.2.2
+PyYAML==6.0.2
+
+# Notebook / Visualization
+ipython==8.26.0
+ipykernel==6.29.5
+jupyter_client==8.6.2
+jupyter_core==5.7.2
+matplotlib==3.9.2
+matplotlib-inline==0.1.7
+Pygments==2.18.0
+rich==13.7.1
+
+# JSON / Validation
+jsonschema==4.23.0
+referencing==0.35.1
+rpds-py==0.20.0
+charset-normalizer==3.3.2
+certifi==2024.8.30
+urllib3==2.2.2
+idna==3.8
+
+# Audio
+pydub==0.25.1
+soundfile==0.12.1
+
+# Dev tools
+ruff==0.6.9
+yapf==0.40.2
+vulture==2.11
+
+# Windows
+pywin32==306
+pywin32-ctypes==0.2.2
